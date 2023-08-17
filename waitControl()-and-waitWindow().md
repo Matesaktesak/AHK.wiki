@@ -6,6 +6,7 @@ This is for example useful when using keyboard shortcuts to focus the search box
 
 ## Usage
 `waitControl(int hwnd, int timeout, function callback) ;`
+
 `waitWindow(int timeout, function callback) ;`
 
 - **hwnd** - pass a valid [Handle to WiNDow](https://www.autohotkey.com/docs/v2/misc/WinTitle.htm#ahk_id) in which to monitor for changes (can be obtained by [WinGetID()](https://www.autohotkey.com/docs/v2/lib/WinGetID.htm))
